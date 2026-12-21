@@ -1,5 +1,5 @@
 {
-  "name": "chrome-devtools-mcp-windows",
+  "name": "chrome-devtools-mcp-bin",
   "private": true,
   "scripts": {
     "build": "bun build --compile --target=bun-windows-x64 --external '*bidi/bidi.js' --external '/bundled/*' ./node_modules/chrome-devtools-mcp/out/Default/gen/src/bin/chrome-devtools-mcp.js --outfile dist/chrome-devtools-mcp.exe"

@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "chrome-devtools-mcp-windows",
+      "name": "chrome-devtools-mcp-bin",
       "dependencies": {
         "@blackwell-systems/gcf": "^2.2.2",
         "@toon-format/toon": "^4.1.0",
