@@ -1,0 +1,17 @@
+{
+  "name": "chrome-devtools-mcp-bin",
+  "private": true,
+  "scripts": {
+    "build:windows-x64": "bun build --compile --target=bun-windows-x64 --external '*bidi/bidi.js' --external '/bundled/*' ./node_modules/chrome-devtools-mcp/out/Default/gen/src/bin/chrome-devtools-mcp.js --outfile dist/chrome-devtools-mcp-windows-x64.exe",
+    "build:linux-x64": "bun build --compile --target=bun-linux-x64 --external '*bidi/bidi.js' --external '/bundled/*' ./node_modules/chrome-devtools-mcp/out/Default/gen/src/bin/chrome-devtools-mcp.js --outfile dist/chrome-devtools-mcp-linux-x64"
+  },
+  "dependencies": {
+    "@blackwell-systems/gcf": "^2.2.2",
+    "@toon-format/toon": "^4.1.0",
+    "chrome-devtools-mcp": "1.17.0",
+    "modern-tar": "^0.8.7",
+    "proxy-agent": "^8.0.3",
+    "yargs": "18.2.0",
+    "yauzl": "^3.4.0"
+  }
+}
