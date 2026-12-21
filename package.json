@@ -2,7 +2,9 @@
   "name": "chrome-devtools-mcp-bin",
   "private": true,
   "scripts": {
-    "build": "bun build --compile --target=bun-windows-x64 --external '*bidi/bidi.js' --external '/bundled/*' ./node_modules/chrome-devtools-mcp/out/Default/gen/src/bin/chrome-devtools-mcp.js --outfile dist/chrome-devtools-mcp.exe"
+    "build": "npm run build:windows-x64 && npm run build:linux-x64",
+    "build:windows-x64": "bun build --compile --target=bun-windows-x64 --external '*bidi/bidi.js' --external '/bundled/*' ./node_modules/chrome-devtools-mcp/out/Default/gen/src/bin/chrome-devtools-mcp.js --outfile dist/chrome-devtools-mcp-windows-x64.exe",
+    "build:linux-x64": "bun build --compile --target=bun-linux-x64 --external '*bidi/bidi.js' --external '/bundled/*' ./node_modules/chrome-devtools-mcp/out/Default/gen/src/bin/chrome-devtools-mcp.js --outfile dist/chrome-devtools-mcp-linux-x64"
   },
   "dependencies": {
     "@blackwell-systems/gcf": "^2.2.2",
