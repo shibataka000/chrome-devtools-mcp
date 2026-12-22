@@ -24,3 +24,5 @@ jobs:
       - run: bun run build:${{ matrix.target }}
       - if: matrix.target == 'linux-x64'
         run: ./dist/chrome-devtools-mcp-linux-x64 --version
+      - if: matrix.target == 'linux-x64'
+        run: bun scripts/smoke-test.ts ./dist/chrome-devtools-mcp-linux-x64
