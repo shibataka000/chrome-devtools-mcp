@@ -7,8 +7,8 @@ import { readdir } from 'node:fs/promises';
 import path from 'node:path';
 
 const targets = {
-  'linux-x64': { target: 'bun-linux-x64', outfile: 'chrome-devtools-mcp-linux-x64' },
-  'windows-x64': { target: 'bun-windows-x64', outfile: 'chrome-devtools-mcp-windows-x64.exe' },
+  'linux-x64': { target: 'bun-linux-x64', outfile: 'chrome-devtools-mcp-standalone-linux-x64' },
+  'windows-x64': { target: 'bun-windows-x64', outfile: 'chrome-devtools-mcp-standalone-windows-x64.exe' },
 } as const;
 
 const name = process.argv[2] as keyof typeof targets;

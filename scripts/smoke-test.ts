@@ -1,4 +1,4 @@
-// Call tools of a compiled chrome-devtools-mcp binary with a headless Chrome.
+// Call tools of a compiled chrome-devtools-mcp-standalone binary with a headless Chrome.
 import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
@@ -9,7 +9,7 @@ if (!binary) {
   process.exit(1);
 }
 
-const workDir = await mkdtemp(path.join(tmpdir(), 'chrome-devtools-mcp-smoke-'));
+const workDir = await mkdtemp(path.join(tmpdir(), 'chrome-devtools-mcp-standalone-smoke-'));
 const server = Bun.spawn(
   [path.resolve(binary), '--headless', '--isolated', '--memory-debugging'],
   { cwd: workDir, stdin: 'pipe', stdout: 'pipe', stderr: 'inherit' },

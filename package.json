@@ -1,5 +1,5 @@
 {
-  "name": "chrome-devtools-mcp-bin",
+  "name": "chrome-devtools-mcp-standalone",
   "private": true,
   "scripts": {
     "build:windows-x64": "bun scripts/build.ts windows-x64",

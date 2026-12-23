@@ -1,4 +1,4 @@
-# chrome-devtools-mcp
+# chrome-devtools-mcp-standalone
 
 ## Build
 
@@ -13,7 +13,7 @@ bun run build:windows-x64
 Call some tools of the built binary with a headless Chrome.
 
 ```bash
-bun scripts/smoke-test.ts ./dist/chrome-devtools-mcp-linux-x64
+bun scripts/smoke-test.ts ./dist/chrome-devtools-mcp-standalone-linux-x64
 ```
 
 ## Differences from the npm package
