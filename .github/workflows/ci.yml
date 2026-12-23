@@ -32,4 +32,4 @@ jobs:
           bun-version-file: .bun-version
       - run: bun install --frozen-lockfile
       - run: bun run build:linux-x64
-      - run: bun scripts/smoke-test.ts ./dist/chrome-devtools-mcp-linux-x64
+      - run: bun scripts/smoke-test.ts ./dist/chrome-devtools-mcp-standalone-linux-x64
