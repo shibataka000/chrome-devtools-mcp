@@ -11,17 +11,13 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        target: [linux-x64, windows-x64]
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: oven-sh/setup-bun@v2.2.0
         with:
           bun-version-file: .bun-version
       - run: bun install --frozen-lockfile
-      - run: bun run build:${{ matrix.target }}
+      - run: bun run build
 
   smoke-test:
     runs-on: ubuntu-latest
@@ -31,5 +27,5 @@ jobs:
         with:
           bun-version-file: .bun-version
       - run: bun install --frozen-lockfile
-      - run: bun run build:linux-x64
+      - run: bun run build
       - run: bun scripts/smoke-test.ts ./dist/chrome-devtools-mcp-standalone-linux-x64

@@ -4,8 +4,7 @@
 
 ```bash
 bun install --frozen-lockfile
-bun run build:linux-x64
-bun run build:windows-x64
+bun run build
 ```
 
 ## Test
