@@ -20,8 +20,7 @@ jobs:
         with:
           bun-version-file: .bun-version
       - run: bun install --frozen-lockfile
-      - run: bun run build:linux-x64
-      - run: bun run build:windows-x64
+      - run: bun run build
       - run: bun scripts/smoke-test.ts ./dist/chrome-devtools-mcp-standalone-linux-x64
       - run: gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --generate-notes
         env:
