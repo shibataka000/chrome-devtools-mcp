@@ -3,7 +3,7 @@
 ## Build
 
 ```bash
-bun install
+bun install --frozen-lockfile
 bun run build:linux-x64
 bun run build:windows-x64
 ```
